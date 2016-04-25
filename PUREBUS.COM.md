@@ -6,7 +6,7 @@ Just a couple of decades ago, the internet was virtually unknown to the masses. 
 
 This growth of the internet has changed the way many businesses work too. The speed and convenience with which many businesses can now operate has made it easier for them to reach the masses and expand their businesses. On the internet, everyone is equal.
 
-Purebus
+
 
 The travel industry has benefited quite a bit from the internet. Travel agents now have a better opportunity of reaching customers to help them with air or hotel bookings. With so many people now preferring online travel bookings, a number of travel portals have popped up all over the internet. I'm going to be looking at one of them in particular here, Purebus.
 
@@ -16,7 +16,7 @@ Now, Purebus is the best online travel portal I have come across in a very long 
 
 Website
 
-The first thing that strikes you when you visit the Purebus website is that there's an app you can use too. For me, a website which has an app automatically becomes more appealing since, let's face it, we all prefer using our smartphones instead of our laptops. So they've got that going for them.
+The first thing that strikes you when you visit the  website is that there's an app you can use too. For me, a website which has an app automatically becomes more appealing since, let's face it, we all prefer using our smartphones instead of our laptops. So they've got that going for them.
 
 But since this is primarily a review of the website, I'll just stick to that. There are links to every service they provide on the homepage itself. Whether you want to book a bus, hotel, flights or a holiday, just enter your details and you're good to go. They also offer you a number of different recharge/bill payment options like mobile, DTH, data card, landline, electricity bill, insurance and gas.
 
